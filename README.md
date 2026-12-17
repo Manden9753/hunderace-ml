@@ -23,7 +23,7 @@ Accuracy på 158 testbilleder:
 | Eget CNN | 36,7 % |
 | ResNet50 | 93,7 % |
 
-## Hvis du vil kørerprojektet
+## Hvis du vil kører projektet
 1. Åbn `hunderace_eksamensprojekt.ipynb` i [Google Colab](https://colab.research.google.com)
 2. Vælg Runtime → Change runtime type → T4 GPU
 3. Kør cellerne oppefra og ned
